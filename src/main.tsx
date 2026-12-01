@@ -58,6 +58,12 @@ function App() {
           <div className="demo-visual"><div className="browser-bar"><span>Vista de la demo</span><span>{new URL(demo.url).hostname}</span></div><img key={demo.id} src={demo.image} alt={`Captura real de ${demo.name}`} width="1528" height="651" loading="lazy"/><div className="demo-footer"><span>Revisión: 20 noviembre 2026</span><a href={demo.url} target="_blank" rel="noopener noreferrer">Abrir {demo.name}<span className="sr-only"> en otra pestaña</span></a></div></div>
           <div className="demo-copy" aria-live="polite"><p className="intro">{demo.category}</p><h3>{demo.title}</h3><p>{demo.description}</p><div className="verified"><strong>Qué puedes explorar</strong><p>{demo.verified}</p></div><details key={demo.id}><summary>Alcance y límites de esta demo</summary><p>{demo.limit}</p><p>{demo.note}</p></details></div>
         </article>
+        <div className="maintenance" style={{display: 'block'}}><h3>Más proyectos para explorar</h3><p>Proyectos compartidos por nuestro colaborador. Abre cada enlace para conocerlo; sus funciones no han sido verificadas por JH Digital.</p><ul style={{paddingLeft: '1.25rem', lineHeight: 2.4}}>
+          <li><a className="text-link" href="https://sji-gray.vercel.app" target="_blank" rel="noopener noreferrer">SJI</a></li>
+          <li><a className="text-link" href="https://web-admin-ruddy-seven.vercel.app" target="_blank" rel="noopener noreferrer">Web Admin</a></li>
+          <li><a className="text-link" href="https://currier-mobile.vercel.app" target="_blank" rel="noopener noreferrer">Currier Mobile</a></li>
+          <li><a className="text-link" href="https://tecnoloexpress.vercel.app" target="_blank" rel="noopener noreferrer">Tecnoloexpress</a></li>
+        </ul></div>
         <p className="section-note">No ingreses datos personales ni hagas compras en las demos. Las marcas, tarifas y contenidos de cada ejemplo no forman parte de la oferta de JH Digital.</p>
       </section>
       <section className="services section" id="servicios"><div className="wrap">
